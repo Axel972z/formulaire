@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commande en ligne</title>
+    <style>
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <h2>Commande en ligne</h2>
+    <form action="..." method="post">
+        <fieldset>
+            <legend>Etat Civil</legend>
+            <div>
+                <label>Civilité :</label>
+                <ul>
+                    <li><label><input type="radio" name="civilite" value="Mlle"> Mlle</label></li>
+                    <li><label><input type="radio" name="civilite" value="Madame"> Madame</label></li>
+                    <li><label><input type="radio" name="civilite" value="M"> M</label></li>
+                </ul>
+            </div>
+            <div>
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom">
+            </div>
+            <div>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Adresse de facturation</legend>
+            <div>
+                <label for="adresse-facturation">Adresse :</label>
+                <input type="text" id="adresse-facturation" name="adresse-facturation">
+            </div>
+            <div>
+                <label for="ville-facturation">Ville :</label>
+                <input type="text" id="ville-facturation" name="ville-facturation">
+            </div>
+            <div>
+                <label for="code-postal-facturation">Code postal :</label>
+                <input type="text" id="code-postal-facturation" name="code-postal-facturation">
+            </div>
+            <div>
+                <label for="pays-facturation">Pays :</label>
+                <select id="pays-facturation" name="pays-facturation">
+                    <option value="">Choisissez un pays</option>
+                    <option value="France">France</option>
+                    <option value="Belgique">Belgique</option>
+                    <option value="Suisse">Suisse</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Adresse de livraison</legend>
+            <div>
+                <label for="adresse-livraison">Adresse :</label>
+                <input type="text" id="adresse-livraison" name="adresse-livraison">
+            </div>
+            <div>
+                <label for="ville-livraison">Ville :</label>
+                <input type="text" id="ville-livraison" name="ville-livraison">
+            </div>
+            <div>
+                <label for="code-postal-livraison">Code postal :</label>
+                <input type="text" id="code-postal-livraison" name="code-postal-livraison">
+            </div>
+            <div>
+                <label for="pays-livraison">Pays :</label>
+                <select id="pays-livraison" name="pays-livraison">
+                    <option value="">Choisissez un pays</option>
+                    <option value="France">France</option>
+                    <option value="Belgique">Belgique</option>
+                    <option value="Suisse">Suisse</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <button type="submit">Envoyer</button>
+    </form>
+</body>
+</html>
